@@ -1,0 +1,16 @@
+# Arithmetic Transformer Analysis Summary
+
+## Overall Performance
+- Exact Match Accuracy: 0.1062
+- Total examples: 10100
+- Correctly solved: 1073
+
+## Error Analysis
+Error type distribution:
+- length_error: 7469 (73.95%)
+- other_error: 1558 (15.43%)
+- correct: 1073 (10.62%)
+
+## Operation Type Analysis
+- addition: 0.0784
+- subtraction: 0.1357
